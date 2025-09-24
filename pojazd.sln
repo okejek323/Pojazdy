@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36414.22 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "pojazd", "pojazd\pojazd.csproj", "{FD699069-6B3C-483F-8255-96CB0D239568}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{FD699069-6B3C-483F-8255-96CB0D239568}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{FD699069-6B3C-483F-8255-96CB0D239568}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{FD699069-6B3C-483F-8255-96CB0D239568}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{FD699069-6B3C-483F-8255-96CB0D239568}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {3C3E1137-9DD7-4681-BE69-888D00BC164A}
+	EndGlobalSection
+EndGlobal
